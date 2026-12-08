@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node initiate && tsc",
-    "dev": "node initiate && tsc -w",
+    "build": "node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && tsc -w",
     "serve": "npx http-server public -p 5000"
   },
   "devDependencies": {
