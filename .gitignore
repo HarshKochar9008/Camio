@@ -46,7 +46,6 @@ $RECYCLE.BIN/
 *.temp
 
 # Env & Logs
-.env*
 logs/
 *.log
 
@@ -63,3 +62,4 @@ coverage/
 .LSOverride
 Icon?
 ._*
+config.bat
